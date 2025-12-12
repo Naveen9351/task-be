@@ -13,14 +13,15 @@ const server = http.createServer(app);
 // === SOCKET.IO ===
 const io = new Server(server, {
   cors: {
-    origin: ["https://tasks-gu3lypasd-naveen9351s-projects.vercel.app/"],
-    methods: ["GET", "POST"]
+    origin: "https://tasks-tau-one.vercel.app",
+    methods: ["GET", "POST"],
+    credentials: true
   }
 });
 
 // === MIDDLEWARE ===
 app.use(cors({
-  origin: ["https://tasks-gu3lypasd-naveen9351s-projects.vercel.app/"]
+  origin: "https://tasks-tau-one.vercel.app"
 }));
 app.use(express.json());
 
